@@ -1,0 +1,6 @@
+# FrameX URL redirects / SPA fallbacks
+# Format: source  destination  status
+
+/privacy    /index.html   200
+/terms      /index.html   200
+/*          /index.html   200

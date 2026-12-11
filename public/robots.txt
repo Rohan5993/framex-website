@@ -1,4 +1,35 @@
 User-agent: *
 Allow: /
 
+# AI / LLM crawlers
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+Sitemap: https://theframex.com/sitemap-index.xml
 Sitemap: https://theframex.com/sitemap.xml
+Sitemap: https://theframex.com/sitemap.txt
+
+# Discovery
+# https://theframex.com/llm.txt
+# https://theframex.com/llms.txt
+# https://theframex.com/humans.txt
+# https://theframex.com/security.txt
+# https://theframex.com/.well-known/security.txt

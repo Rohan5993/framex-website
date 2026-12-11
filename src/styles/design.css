@@ -1262,7 +1262,7 @@ footer{padding:22px 0 26px !important}
 }
 /* ---------- v38: one section rhythm ---------- */
 .fx{--sec:clamp(88px,10vw,148px)}
-#top{padding-bottom:clamp(24px,3vw,48px) !important}
+#top{padding-top:clamp(96px,12vw,160px) !important;padding-bottom:clamp(24px,3vw,48px) !important}
 #problem{padding-bottom:var(--sec) !important}
 #problem.fx-hs-on{padding:0 !important;margin-top:calc(var(--sec) - 56px);margin-bottom:-40px}
 .fx-hs-on .fx-hs-sticky{padding-top:56px !important;padding-bottom:40px !important}
@@ -2029,3 +2029,13 @@ section[aria-label="Market evidence"] .fx-reveal{align-items:center !important}
     margin-bottom:0 !important;
   }
 }
+
+/* ---------- legal pages ---------- */
+.fx-legal-body{display:flex;flex-direction:column;gap:20px;color:#3F3C36;font-size:15.5px;line-height:1.65}
+.fx-legal-body section{margin:0}
+.fx-legal-body h2{margin:0 0 8px;font-family:Montserrat,sans-serif;font-weight:500;font-size:clamp(18px,1.8vw,21px);line-height:1.25;color:#0C0E0D;letter-spacing:-.01em}
+.fx-legal-body p{margin:0 0 8px}
+.fx-legal-body ul{margin:6px 0 0;padding-left:1.2em}
+.fx-legal-body li{margin:0 0 6px}
+.fx-legal-body a{color:#B83A14}
+.fx-legal-body a:hover{color:#8F2C0F}

@@ -1,0 +1,16 @@
+RewriteEngine On
+RewriteBase /
+
+# Keep real files and folders as-is
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# SPA fallback for React routes (/privacy, /terms, etc.)
+RewriteRule ^ index.html [L]
+
+# Error pages
+ErrorDocument 404 /404.html
+ErrorDocument 500 /500.html
+ErrorDocument 502 /500.html
+ErrorDocument 503 /500.html

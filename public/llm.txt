@@ -49,6 +49,16 @@ it translates the client's own technical truth into what buyers need to decide).
 - 71% of "hidden" buyers in a deal have little or no contact with sales (Edelman–LinkedIn).
 - Only ~0.3% of B2B companies post more than twice a week on LinkedIn.
 
+## Important URLs
+
+- Home: https://theframex.com/
+- Privacy Policy: https://theframex.com/privacy
+- Terms & Conditions: https://theframex.com/terms
+- LinkedIn: https://www.linkedin.com/company/theframex
+- Sitemap: https://theframex.com/sitemap.xml
+- Humans: https://theframex.com/humans.txt
+- Manifest: https://theframex.com/site.webmanifest
+
 ## Contact
 
 Primary call to action across the site: "Book a call."
@@ -57,4 +67,4 @@ Primary call to action across the site: "Book a call."
 
 This file is a plain-text, LLM-oriented summary of https://theframex.com/ per the
 llms.txt convention (llmstxt.org). For the full page, see the live site; for structural
-navigation, see /sitemap.txt.
+navigation, see /sitemap.xml and /sitemap.txt.

@@ -1,0 +1,7 @@
+Contact: https://theframex.com/#contact
+Contact: https://www.linkedin.com/company/theframex
+Expires: 2027-12-11T00:00:00.000Z
+Preferred-Languages: en
+Canonical: https://theframex.com/.well-known/security.txt
+Policy: https://theframex.com/privacy
+Hiring: https://www.linkedin.com/company/theframex

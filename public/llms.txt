@@ -1,3 +1,16 @@
 # FrameX (TheFrameX)
 
-Canonical source: https://theframex.com/llm.txt
+> FrameX helps B2B founders and firms turn LinkedIn into qualified pipeline.
+
+- Home: https://theframex.com/
+- Privacy: https://theframex.com/privacy
+- Terms: https://theframex.com/terms
+- LinkedIn: https://www.linkedin.com/company/theframex
+- Full AI summary: https://theframex.com/llm.txt
+- Sitemap: https://theframex.com/sitemap.xml
+
+## What FrameX is
+FrameX builds LinkedIn infrastructure: positioning, authority content, lead resources, buyers signal, conversations, and pipeline handover. Built in 14 days. Live on day 15.
+
+## Who it is for
+B2B founders and firms that sell expertise-heavy services and want buyers to find them, understand them, trust them, and buy.

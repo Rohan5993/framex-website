@@ -10,13 +10,18 @@
     />
     <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
     <meta name="author" content="FrameX" />
+    <meta name="theme-color" content="#FF5B2E" />
     <meta
       name="keywords"
-      content="FrameX, TheFrameX, LinkedIn marketing, B2B marketing, B2B pipeline, LinkedIn lead generation, positioning, authority content"
+      content="FrameX, TheFrameX, LinkedIn marketing, B2B marketing, B2B pipeline, LinkedIn lead generation, positioning, authority content, LinkedIn agency alternative"
     />
     <link rel="canonical" href="https://theframex.com/" />
+    <link rel="author" href="/humans.txt" />
+    <link rel="manifest" href="/site.webmanifest" />
 
+    <!-- Open Graph -->
     <meta property="og:type" content="website" />
+    <meta property="og:locale" content="en_US" />
     <meta property="og:site_name" content="FrameX" />
     <meta property="og:title" content="FrameX | LinkedIn Positioning-to-Pipeline System" />
     <meta
@@ -25,7 +30,9 @@
     />
     <meta property="og:url" content="https://theframex.com/" />
     <meta property="og:image" content="https://theframex.com/favicon.svg" />
+    <meta property="og:image:alt" content="FrameX LinkedIn Positioning-to-Pipeline System" />
 
+    <!-- Twitter / X -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="FrameX | LinkedIn Positioning-to-Pipeline System" />
     <meta
@@ -33,31 +40,248 @@
       content="FrameX helps B2B companies build LinkedIn infrastructure that turns expertise into pipeline."
     />
     <meta name="twitter:image" content="https://theframex.com/favicon.svg" />
+    <meta name="twitter:image:alt" content="FrameX LinkedIn Positioning-to-Pipeline System" />
 
+    <!-- Organization schema -->
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
         "@type": "Organization",
+        "@id": "https://theframex.com/#organization",
         "name": "FrameX",
-        "alternateName": "TheFrameX",
+        "alternateName": ["TheFrameX", "Frame X"],
         "url": "https://theframex.com/",
-        "logo": "https://theframex.com/favicon.svg"
+        "logo": "https://theframex.com/favicon.svg",
+        "image": "https://theframex.com/favicon.svg",
+        "sameAs": ["https://www.linkedin.com/company/theframex"],
+        "description": "FrameX builds LinkedIn Positioning-to-Pipeline systems for B2B founders and firms.",
+        "foundingDate": "2024",
+        "areaServed": "Worldwide",
+        "knowsAbout": [
+          "LinkedIn marketing",
+          "B2B positioning",
+          "Authority content",
+          "Buyer signals",
+          "Pipeline generation"
+        ]
       }
     </script>
+
+    <!-- WebSite schema -->
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
         "@type": "WebSite",
+        "@id": "https://theframex.com/#website",
         "name": "FrameX",
         "alternateName": "TheFrameX",
         "url": "https://theframex.com/",
-        "potentialAction": {
-          "@type": "SearchAction",
-          "target": "https://theframex.com/?q={search_term_string}",
-          "query-input": "required name=search_term_string"
+        "publisher": { "@id": "https://theframex.com/#organization" },
+        "inLanguage": "en"
+      }
+    </script>
+
+    <!-- WebPage schema -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "https://theframex.com/#webpage",
+        "url": "https://theframex.com/",
+        "name": "FrameX | LinkedIn Positioning-to-Pipeline System",
+        "description": "FrameX helps B2B companies turn LinkedIn into qualified pipeline with five connected systems.",
+        "isPartOf": { "@id": "https://theframex.com/#website" },
+        "about": { "@id": "https://theframex.com/#organization" },
+        "primaryImageOfPage": {
+          "@type": "ImageObject",
+          "url": "https://theframex.com/favicon.svg"
+        },
+        "inLanguage": "en"
+      }
+    </script>
+
+    <!-- Breadcrumb schema -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://theframex.com/"
+          }
+        ]
+      }
+    </script>
+
+    <!-- Service schema -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "@id": "https://theframex.com/#service",
+        "name": "FrameX LinkedIn Positioning-to-Pipeline System",
+        "url": "https://theframex.com/",
+        "image": "https://theframex.com/favicon.svg",
+        "provider": { "@id": "https://theframex.com/#organization" },
+        "description": "A five-system LinkedIn infrastructure engagement that turns founder expertise into qualified pipeline: positioning, authority content, lead resources, buyers signal, and conversations.",
+        "serviceType": "LinkedIn Positioning-to-Pipeline System",
+        "areaServed": "Worldwide",
+        "audience": {
+          "@type": "Audience",
+          "audienceType": "B2B founders and firms"
+        },
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "FrameX connected systems",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Positioning",
+                "description": "ICP, buying triggers, message map, and LinkedIn profile architecture."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Authority Content",
+                "description": "Editorial architecture and founder posts that associate you with buyer problems."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Lead Resources",
+                "description": "Decision assets buyers use to evaluate and defend choosing you."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Buyers Signal",
+                "description": "Signal monitoring from LinkedIn and Sales Navigator for timing."
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Conversations",
+                "description": "Manual, context-led LinkedIn conversations that hand over qualified opportunities."
+              }
+            }
+          ]
         }
       }
     </script>
+
+    <!-- Article schema (methodology overview on homepage) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "LinkedIn Positioning-to-Pipeline System for B2B Founders",
+        "description": "How FrameX builds LinkedIn infrastructure so buyers find you, understand you, trust you, and buy.",
+        "author": { "@id": "https://theframex.com/#organization" },
+        "publisher": { "@id": "https://theframex.com/#organization" },
+        "mainEntityOfPage": { "@id": "https://theframex.com/#webpage" },
+        "image": "https://theframex.com/favicon.svg",
+        "datePublished": "2026-01-01",
+        "dateModified": "2026-12-11",
+        "inLanguage": "en",
+        "articleSection": "LinkedIn marketing infrastructure"
+      }
+    </script>
+
+    <!-- FAQ schema (kept in sync with src/data/faq.js; also injected at runtime) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "So you're a LinkedIn agency?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. We build infrastructure, the system that turns your expertise into pipeline, and LinkedIn is where it runs. A LinkedIn agency sells you posts, connection requests or booked calls. We fix positioning, proof, timing and conversations, in that order, and hand your team qualified opportunities. Same channel, different job."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "We get most of our business through referrals. Why change?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Don't replace referrals; extend them. Referrals work because trust transfers. The limit is reach: they can't get you to buyers outside your network, and even referred buyers check your LinkedIn first. Research found more than half of buyers had ruled out a referred firm before speaking to it, most often because they couldn't tell what the firm did. We make sure a referral lands on a profile that confirms it."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "We tried LinkedIn. It didn't work.",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Usually one of three things went wrong. The profile didn't say who you're for, the content was about you rather than the buyer's decisions, or the outreach opened with a pitch. Those are positioning and conversation problems, not channel problems. The diagnostic will show which one it was. If LinkedIn genuinely isn't your leak, we'll tell you."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Our founder has no time.",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The system is built around that. Expect about four hours in the first 14 days, mostly interviews and approvals. After that, it's a 30-minute monthly interview, a monthly review call, and a few minutes a week approving posts and conversations. What we can't replace is the founder's judgment. That's the asset: we need access to it, not hours of it."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you use automation or bots on my account?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Every post and every conversation is handled by hand, from your account, in your voice, with your approval. We use Sales Navigator to read signals and build lists, not to send on autopilot. Your reputation is the whole point; we don't spend it."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How fast will we see something happen?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Setup takes 14 days and execution starts on day 15, so month 1 is a working month. In month 1 we aim for initial traction: target accounts viewing the profile, fit accounts downloading the first resource, and the first trigger-led conversations. Qualified opportunities in a considered, multi-person sale usually take longer to form, which is why we review every month and recommend at least three months together."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is this lead generation?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Lead-gen agencies optimise for meetings booked. We build the conditions for buyers to understand, trust and choose you, and we start conversations only when there's a real reason to talk. You get qualified opportunities with context, not a calendar full of curiosity calls."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "You don't know our field.",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "We don't pretend to. We won't impersonate your experts, and we won't publish claims you haven't approved. Our expertise is how expertise-led work gets bought on LinkedIn: the buying committee, evaluation, the business case, the risk review. You bring the truth of what you do, and we translate it into what the buyer needs in order to decide."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why three months?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Month 1 gets the system live and creates initial traction. Month 2 uses that data to sharpen positioning, content and triggers. Month 3 compounds what works. A buyer who sees your thinking for one month may remember you; one who sees it for a quarter starts to shortlist you."
+            }
+          }
+        ]
+      }
+    </script>
+
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   </head>
   <body>

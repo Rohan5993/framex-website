@@ -1,0 +1,15 @@
+/* TEAM */
+Company: FrameX (TheFrameX)
+Site: https://theframex.com/
+LinkedIn: https://www.linkedin.com/company/theframex
+Focus: LinkedIn Positioning-to-Pipeline System for B2B founders and firms
+
+/* SITE */
+Standards: HTML5, CSS3, JavaScript
+Components: React, Vite
+Language: English
+Doctype: HTML5
+Last update: 2026-12-11
+
+/* THANKS */
+Built for B2B founders who want LinkedIn to create qualified pipeline, not noise.

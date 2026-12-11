@@ -1,4 +1,4 @@
-  <section id="top" style="position: relative; padding: clamp(48px, 7vw, 92px) 0 clamp(60px, 7vw, 96px)">
+  <section id="top" style="position: relative; padding: clamp(96px, 12vw, 160px) 0 clamp(40px, 5vw, 64px)">
     <div aria-hidden="true" style="position: absolute; inset: 0; pointer-events: none; background: radial-gradient(55% 60% at 92% 0%, rgba(255,91,46,0.08) 0%, rgba(255,91,46,0.025) 45%, rgba(255,91,46,0) 72%), radial-gradient(45% 50% at 0% 100%, rgba(240,235,226,0.9) 0%, rgba(240,235,226,0) 70%)"></div>
     <div class="fx-wrap" style="position: relative">
       <!--sp:hero--><div class="fx-hv2" aria-hidden="true"><svg viewBox="0 0 470 520">
