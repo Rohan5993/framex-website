@@ -82,7 +82,7 @@ export default function LegalPage({ title, path, description, updated, children 
         </nav>
 
         <main className="fx-sec" style={{ paddingTop: "clamp(20px, 3vw, 36px)", paddingBottom: "clamp(48px, 6vw, 80px)" }}>
-          <div className="fx-wrap" style={{ maxWidth: 720 }}>
+          <div className="fx-wrap">
             <p className="fx-label" style={{ margin: "0 0 10px" }}>Legal</p>
             <h1 className="fx-display fx-h2" style={{ margin: "0 0 8px" }}>{title}</h1>
             <p style={{ margin: "0 0 24px", fontSize: 13, color: "#5F5B53" }}>Last updated: {updated}</p>
